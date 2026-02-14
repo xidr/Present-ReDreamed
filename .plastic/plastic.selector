@@ -1,0 +1,4 @@
+repository "PresentTheGameRedreamed@PrazaVasNormandy@cloud"
+  path "/"
+    br "/main"
+    co "/main"
